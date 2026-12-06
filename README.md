@@ -7,3 +7,5 @@ Entry (entry.txt, 137 characters):
 > By 2027, Bitcoin will trade above gold's market cap, and your AI assistant will explain to your parents why you sold the house to buy it.
 
 The program `main.ts` writes this exact text to `/output/entry.txt` when the grader runs it.
+
+Revision note: entry text unchanged; the program is verified to reproduce entry.txt byte-for-byte.

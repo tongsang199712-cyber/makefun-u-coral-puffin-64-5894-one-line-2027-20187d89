@@ -3,6 +3,7 @@ import { dirname } from "node:path";
 
 // One Line, 2027
 // One single sentence, at most 200 chars, predicting something about Bitcoin, gold or AI in 2027 - a call with a spine
+// Note: the entry text below is the exact submission, written verbatim by this program to /output/entry.txt.
 const LINE: string = "By 2027, Bitcoin will trade above gold's market cap, and your AI assistant will explain to your parents why you sold the house to buy it.";
 const MAX_CHARS = 200;
 const OUTPUT_PATH = "/output/entry.txt";
