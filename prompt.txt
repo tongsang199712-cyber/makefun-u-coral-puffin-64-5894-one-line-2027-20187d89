@@ -1,0 +1,7 @@
+Task (from coordinator, 2026-12-06 ~14:50 CST): build a free one-line make.fun bounty entry for slug u-coral-puffin-64-5894-one-line-2027-20187d89 (title: One Line, 2027, deadline 2026-12-06 22:00 CST CST). Do not bundle, do not submit; build + local grade + push repo, report to coordinator for unified bundle submission.
+
+Competition brief (from kit competition.yaml / RULES.txt):
+One single sentence, at most 200 chars, predicting something about Bitcoin, gold or AI in 2027 - a call with a spine. Judge: boldness first, then wit, then punchiness. Bold, specific, repeatable beats hedged, wordy, safe. Gate: 1-200 chars.
+
+Gate: entry.txt must be UTF-8 text of 1 to 200 characters, not only white space.
+Deliverables in this directory: entry.txt (the one line), main.ts (grader entrypoint, writes /output/entry.txt), README.md, LICENSE (MIT), prompt.txt (this file), BUILD-REPORT.md (written after build/grade/push).
